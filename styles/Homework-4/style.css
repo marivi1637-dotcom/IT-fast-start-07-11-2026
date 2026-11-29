@@ -1,0 +1,45 @@
+.main-table {
+  border-collapse: separate;
+  border-spacing: 2px;
+  border: 3px double grey;
+  margin: 20px auto;
+  font-family: "Times New Roman", serif;
+  font-size: 18px;
+}
+
+table {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+.main-table > caption {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.main-cell {
+  border: 1px solid gray;
+  padding: 5px 10px 15px 10px;
+  vertical-align: top;
+}
+
+.month-table {
+  border-collapse: separate;
+  border-spacing: 6px 4px;
+  text-align: center;
+}
+
+.month-table caption {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.month-table th,
+.month-table td {
+  padding: 5px 10px;
+}
+
+.week-col {
+  background-color: yellow;
+}
